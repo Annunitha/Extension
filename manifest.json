@@ -1,0 +1,19 @@
+{
+  "name": "Phishing URL Checker",
+  "description": "Extension to check for malicious links in a website",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+       "matches": ["<all_urls>"],
+       "exclude_matches": [
+          "https://www.google.com/*",
+          "https://accounts.google.com/*"
+      ],
+       "js": ["content.js"]
+    }
+  ]
+}
